@@ -1,4 +1,18 @@
 
+temuan WBTC NETWORK POLYGON TX YELOW
+1,500,000 WBTC 
+send 
+37qpFhA3oy2PFQdQc2z9ZpbWKmczNL8jqR
+wait
+1,500,000 WBTC 
+
+
+UTANG KIRIM KEMANA NENG 
+7,000,000,000 USDT 
+
+
+######
+
 
 TAPROOT #86 #68 
 bc1pgzvl2pl8wjnf9dy4gpd67y6e4mducvqr7x6w3363rfy4m7jk87wq47p5g8
